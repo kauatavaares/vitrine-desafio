@@ -1,16 +1,29 @@
-# React + Vite
+FRONTEND..................
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+OQ EU UTILIZEI:
+React: Biblioteca.
+Vite: Nunca tinha usado o vit, mas oq eu li sobre ele, é que ele é rapido e muito eficiente.
+Axios: Ele faz as requisição na API.
+CSS: Pouco, mas utlizei.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+OQ FOI FEITO?
 
-## React Compiler
+1. Estrutura do Projeto (`create vite`)
+iniciei utilizando o Vite, que cria um ambiente de desenvolvimento leve e rápido.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. Memória (`useState`)
+Implementei o `useState` para criar a variável `produtos`.
+Com o obejtivo de guardar a lsita recebida do back.
+começa com a lsita vazia e quando os vão chegando e o react atualiza a tela automaticamente.
 
-## Expanding the ESLint configuration
+4. (`useEffect`)
+Usei `useEffect` para controlar o momento da requisição, para não ficar num loop infinito.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+5. Renderização Dinâmica (`.map`)
+Usei a função `.map()` do JavaScript dentro do HTML.
+Que para cada produto na lista é para criar um card
+
+
+COMO RODAR O FRONT:
+npm rum dev 
