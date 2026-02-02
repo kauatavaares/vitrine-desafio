@@ -1,0 +1,12 @@
+# Pastas pesadas do Python
+venv/
+__pycache__/
+*.pyc
+
+# Banco de dados (opcional, mas recomendado não subir)
+db.sqlite3
+
+# Pastas pesadas do React
+node_modules/
+dist/
+.env
